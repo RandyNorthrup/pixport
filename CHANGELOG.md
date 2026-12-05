@@ -5,6 +5,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions follo
 
 ## [Unreleased]
 
+### Fixed
+
+- **LICENSE now holds the MIT text.** The README, its badge and `pyproject.toml`
+  have always declared MIT, but the LICENSE file still had the GPL-3.0 text from
+  the repository's first commit.
+
 ## [2.1.1] - 2026-11-21
 
 ### Fixed
